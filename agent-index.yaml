@@ -289,7 +289,7 @@
         "task and criterion",
         "redacted observation",
         "intervention request",
-        "checkpoint or not persisted",
+        "checkpoint status and reference",
         "verification and next action"
       ],
       "stop_on": [

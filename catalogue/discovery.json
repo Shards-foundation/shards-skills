@@ -151,6 +151,18 @@
         "prove task completion"
       ]
     },
+    "shards-hitl": {
+      "signals": [
+        "human in the loop",
+        "hitl",
+        "human intervention",
+        "missing api key",
+        "mandatory approval",
+        "environmental blocker",
+        "human configuration",
+        "credential provisioning"
+      ]
+    },
     "shards-host-compatibility": {
       "signals": [
         "native skill discovery",

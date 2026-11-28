@@ -23,6 +23,7 @@ to obtain ranked, metadata-only matches; inspect the relevant descriptor and pro
 after selection. Search results describe applicability. Host permissions govern execution.
 - For any multi-step change, establish or recover a stable task contract with shards-task-contract and shards-context-recovery; use the append-only operating ledger described in docs/operating-loop.md. Do not reinterpret earlier approval or mutate original criteria.
 - Invoke shards-tool-selection before broad tool discovery, shards-progress-control before repeating a failed attempt, and shards-evidence-verification before claiming completion. Route reviewer findings through shards-review-resolution and lessons through shards-learning-capture.
+- Invoke shards-hitl when an essential environmental prerequisite needs human intervention or a mandatory human gate applies; checkpoint the blocked action, request only the minimum intervention, and reverify before resuming. Do not treat this workflow as authority.
 - Use shards-skill-evaluation and shards-skill-improver for evidence-gated changes only. Document actual host adapter tests through shards-host-compatibility; none of these draft skills grants elevated permissions or dispatcher execution.
 - Repository inspection: plugin skill shards-repository-health.
 - Third-party or local skill assessment: shards-skill-audit.

@@ -4,7 +4,7 @@
 
 # Shards Skills
 
-Shards Skills is an independently developed library of workflows for AI-assisted engineering, security, research and operations. It contains 60 catalogue skills, 13 curated Shards Core workflows, and four separate native host candidates.
+Shards Skills is an independently developed library of workflows for AI-assisted engineering, security, research and operations. It contains 61 catalogue skills, 13 curated Shards Core workflows, and four separate native host candidates.
 
 ## Guides and agent navigation
 
@@ -142,7 +142,7 @@ Open the selected `SKILL.md` and inspect the prerequisites, workflow, expected o
 | Research and analyse | [Evidence-based research](skills/evidence-based-research/SKILL.md), [scientific research](skills/scientific-research/SKILL.md), [reproducible data analysis](skills/reproducible-data-analysis/SKILL.md) |
 | Check local repository and agent workflows | [Shards Core](plugins/shards-core/README.md), [governed dispatcher](docs/skill-dispatch.md), [local agent harness](docs/agent-harness.md) |
 
-See the [60 catalogue entries](catalogue/catalogue.json) and the [discovery guide](docs/skill-discovery.md) for curated and native candidate lookup and GitHub-hosted search.
+See the [61 catalogue entries](catalogue/catalogue.json) and the [discovery guide](docs/skill-discovery.md) for curated and native candidate lookup and GitHub-hosted search.
 
 ## Security and governance
 

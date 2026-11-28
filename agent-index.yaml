@@ -258,6 +258,46 @@
         "unverified run",
         "unequal comparison conditions"
       ]
+    },
+    {
+      "id": "human_intervention",
+      "keywords": [
+        "human in the loop",
+        "hitl",
+        "human intervention",
+        "environmental blocker",
+        "missing api key",
+        "mandatory approval",
+        "credential provisioning"
+      ],
+      "primary_skill": "shards-hitl",
+      "primary_path": "skills/shards-hitl/SKILL.md",
+      "helper_skills": [
+        "shards-progress-control",
+        "shards-context-recovery",
+        "shards-sec-secrets-keys"
+      ],
+      "helper_paths": [
+        "skills/shards-progress-control/SKILL.md",
+        "skills/shards-context-recovery/SKILL.md",
+        "skills/shards-sec-secrets-keys/SKILL.md"
+      ],
+      "guide": "docs/operating-loop.md",
+      "mode": "read",
+      "first_action": "Bind the observed blocker to the original criterion; identify the smallest permissible intervention without executing the gated action",
+      "evidence": [
+        "task and criterion",
+        "redacted observation",
+        "intervention request",
+        "checkpoint or not persisted",
+        "verification and next action"
+      ],
+      "stop_on": [
+        "denial",
+        "unverified authority",
+        "unresolved blocker",
+        "unsafe credential handling"
+      ]
     }
   ],
   "selection_rules": [

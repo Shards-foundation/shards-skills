@@ -89,7 +89,7 @@ class RepositoryTests(unittest.TestCase):
  def test_every_active_skill_has_a_discovery_profile(self):
   data=json.loads((ROOT/'catalogue/catalogue.json').read_text(encoding='utf-8'))
   profiles=json.loads((ROOT/'catalogue/discovery.json').read_text(encoding='utf-8'))['skills']
-  self.assertEqual(len(data['skills']),60)
+  self.assertEqual(len(data['skills']),61)
   self.assertEqual({entry['name'] for entry in data['skills']},set(profiles))
   for entry in data['skills']:
    self.assertTrue(entry['signals'])

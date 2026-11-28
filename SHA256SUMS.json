@@ -626,13 +626,13 @@
   },
   {
     "path": "skills/shards-hitl/SKILL.md",
-    "sha256": "e870c91506b187cc2a74fe5dfc83cfc7a9a2f97ca2eef88e84c3a54908631416",
-    "bytes": 8495
+    "sha256": "3f32f6d6cb36031ecb096776c7832d9523baa58b9afc1d66df327052227a6eb5",
+    "bytes": 9900
   },
   {
     "path": "skills/shards-hitl/references/cases.json",
-    "sha256": "18af43bf33368aa0f68c5fd346bffefca236732acdf1543f842c732d82de5cdf",
-    "bytes": 5632
+    "sha256": "b1e826221b3d9fb3377b20cca61a170d81e526847b9decf4a9e286495a02b65a",
+    "bytes": 7376
   },
   {
     "path": "skills/shards-host-compatibility/SKILL.md",
@@ -931,8 +931,8 @@
   },
   {
     "path": "tests/test_hitl_skill.py",
-    "sha256": "2d36b7d6e6cc80558a81d78de4cb0b3317af70a0f8b9b497937ec1e4679c8dc3",
-    "bytes": 1565
+    "sha256": "52913ed24c305ad57c79ee4fb60dba89df076dcec4f45c6e7186f1c6b783430b",
+    "bytes": 1886
   },
   {
     "path": "tests/test_host_ab_eval.py",

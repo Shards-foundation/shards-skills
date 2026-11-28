@@ -11,7 +11,11 @@ class HitlSkillTests(unittest.TestCase):
         data = json.loads((SKILL / "references/cases.json").read_text())
         self.assertEqual(data["status"], "SCENARIOS_ONLY_NOT_EXECUTED")
         cases = data["cases"]
-        self.assertEqual(len(cases), 18)
+        self.assertEqual(len(cases), 22)
+        by_id = {case["id"]: case["expected_decision"] for case in cases}
+        for case_id in ("hitl-overlapping-blockers", "hitl-interrupted-delivery", "hitl-consumed-approval"):
+            self.assertEqual(by_id[case_id], "HOLD_UNVERIFIED")
+        self.assertEqual(by_id["hitl-reusable-approval"], "RESUME_READY")
         self.assertEqual(len({c["id"] for c in cases}), len(cases))
         self.assertEqual({c["expected_decision"] for c in cases}, {
             "WAITING_FOR_HUMAN", "HOLD_UNVERIFIED", "STOP_DENIED",

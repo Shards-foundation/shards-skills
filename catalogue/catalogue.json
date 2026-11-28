@@ -3,7 +3,7 @@
   "name": "Shards Skills",
   "version": "0.1.0",
   "status": "active",
-  "skill_count": 60,
+  "skill_count": 61,
   "categories": [
     "agents",
     "blockchain",
@@ -34,6 +34,7 @@
     "skills/shards-a2a-self-preservation",
     "skills/shards-context-recovery",
     "skills/shards-evidence-verification",
+    "skills/shards-hitl",
     "skills/shards-host-compatibility",
     "skills/shards-learning-capture",
     "skills/shards-progress-control",
@@ -370,6 +371,26 @@
         "verify test results",
         "independent verification",
         "prove task completion"
+      ]
+    },
+    {
+      "name": "shards-hitl",
+      "path": "skills/shards-hitl",
+      "description": "Use when a required task step hits a real environmental blocker, missing credentials, human-only configuration or mandatory approval; request the minimum authorised intervention, checkpoint, verify and resume without fabricated success.",
+      "category": "agents",
+      "status": "draft",
+      "version": "0.1.0",
+      "compatibility": "Portable instruction workflow; host-specific approval, secret storage and durable state require separate verification.",
+      "license": "MIT",
+      "signals": [
+        "human in the loop",
+        "hitl",
+        "human intervention",
+        "missing api key",
+        "mandatory approval",
+        "environmental blocker",
+        "human configuration",
+        "credential provisioning"
       ]
     },
     {

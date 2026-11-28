@@ -75,7 +75,7 @@ class SkillSearchTests(unittest.TestCase):
 
     def test_real_catalogue_has_separate_trust_classes(self):
         entries = discovery.catalogue_entries()
-        self.assertEqual(len(entries), 60)
+        self.assertEqual(len(entries), 61)
         self.assertTrue(all(entry["execution"] == "not-dispatchable" for entry in entries))
         curated = discovery.curated_entries()
         self.assertEqual(len(curated), len(discovery.REGISTRY))

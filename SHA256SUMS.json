@@ -76,8 +76,8 @@
   },
   {
     "path": "AGENTS.md",
-    "sha256": "52e473a9c402cf68a8eb4ddaa6375c1bfc8105c46e8199a474c9cdea4ea54e1f",
-    "bytes": 7839
+    "sha256": "d413d9366dffc19291d03ea1d05c9eb2f657ba2ce336dab0866e2c1e45039414",
+    "bytes": 8656
   },
   {
     "path": "CLAUDE.md",
@@ -96,8 +96,8 @@
   },
   {
     "path": "README.md",
-    "sha256": "5bbcd5d97ee31d907efd8a088eb68051e033a94f7fe981feed421c6dad7a0e4e",
-    "bytes": 8323
+    "sha256": "6f992ad893d8cb54d5cd777036ca5fe5337f846afc9155469d95ca0d7a45673d",
+    "bytes": 16729
   },
   {
     "path": "SECURITY.md",
@@ -110,19 +110,29 @@
     "bytes": 1098
   },
   {
+    "path": "agent-index.yaml",
+    "sha256": "b2dc9ea5771c80dd7b2e4acbeba3816068ad103024d658e32ff22e35a8b29b7d",
+    "bytes": 10621
+  },
+  {
     "path": "agent.md",
     "sha256": "1da40e09960527764a75dc26ec96d3784fcc157991b83f8e301aaaf021e5cf53",
     "bytes": 4530
   },
   {
+    "path": "assets/shards-skills-banner.webp",
+    "sha256": "143dde974102f2db0b11da9fe0e8eef8bf96807b1de2a1e208cdf2e87c856da4",
+    "bytes": 5756
+  },
+  {
     "path": "catalogue/catalogue.json",
-    "sha256": "f321d2ac4a9f52a8edc9100a6f55fc08b4e580e4a7da5a0e620a82df8f3f0698",
-    "bytes": 40533
+    "sha256": "e2ea029e5f01c0fefe12ea844b595fbbfd79e5567e3df5eb1c58003543065d04",
+    "bytes": 41403
   },
   {
     "path": "catalogue/discovery.json",
-    "sha256": "7641f4c343fc9c2b970e984463298db3e5e960daad9d1f6056da34bdbdf075e4",
-    "bytes": 12163
+    "sha256": "846e9d3036f7888f860a90754a3b946a241c2278c9d4067236d62c66278635ab",
+    "bytes": 12448
   },
   {
     "path": "catalogue/shards-security-controls.json",
@@ -175,6 +185,16 @@
     "bytes": 1763
   },
   {
+    "path": "docs/cookbook.md",
+    "sha256": "2a21b066ab0e5cff48d99982df47bcf296610510e9fa8a7ef11eb0edef89bbdc",
+    "bytes": 9519
+  },
+  {
+    "path": "docs/faq.md",
+    "sha256": "1752a7d3fc3f50858cfe5137bee47bc5fa2faf5bb71c4af08c95abfc10df8e77",
+    "bytes": 7238
+  },
+  {
     "path": "docs/first-party-skill-task-evidence.md",
     "sha256": "f463c61a701a3783740c61130d78265231a694e39e0d84c3ebde66a2a65b5e6d",
     "bytes": 7430
@@ -191,8 +211,13 @@
   },
   {
     "path": "docs/operating-loop.md",
-    "sha256": "10d3ea577a3de388c2389601472a1b0bce0d388625c34cfa26f3c026488fd8db",
-    "bytes": 8616
+    "sha256": "b2a075b4c7a6d48382bbce5bcaef51102011437c9a93d446c7992cb2e9a12a1f",
+    "bytes": 9320
+  },
+  {
+    "path": "docs/playbook.md",
+    "sha256": "b4dadd6f006faa701834505954a020e2ba61a07c0563545466b091a5e611b443",
+    "bytes": 8134
   },
   {
     "path": "docs/portable-agent-skills.md",
@@ -203,6 +228,11 @@
     "path": "docs/portable-manus-skill.md",
     "sha256": "61e19261af41441591fb518c116ce843576b9663a47154fa1b47ef1ac621f29c",
     "bytes": 4140
+  },
+  {
+    "path": "docs/rulebook.md",
+    "sha256": "b38dc14b93d1c783319063d20a27dd2cc3eb982613739e56bf265bf26dddf629",
+    "bytes": 5784
   },
   {
     "path": "docs/security-assurance.md",
@@ -223,6 +253,11 @@
     "path": "docs/skill-dispatch.md",
     "sha256": "23571ca428c8c98f351746a6497b691e04f44f40116960ed61073242bf006c1e",
     "bytes": 5524
+  },
+  {
+    "path": "docs/user-guide.md",
+    "sha256": "c1b5cd2e2b2a50b1e9c3c93508146cafc44c073ffa6ccfaf5afa190549493ab4",
+    "bytes": 12808
   },
   {
     "path": "evals/README.md",
@@ -590,6 +625,16 @@
     "bytes": 2181
   },
   {
+    "path": "skills/shards-hitl/SKILL.md",
+    "sha256": "3f32f6d6cb36031ecb096776c7832d9523baa58b9afc1d66df327052227a6eb5",
+    "bytes": 9900
+  },
+  {
+    "path": "skills/shards-hitl/references/cases.json",
+    "sha256": "b1e826221b3d9fb3377b20cca61a170d81e526847b9decf4a9e286495a02b65a",
+    "bytes": 7376
+  },
+  {
     "path": "skills/shards-host-compatibility/SKILL.md",
     "sha256": "f82ad026331afaebda86ba15421f2b238f103ba6c5c065c8e6a60a5dc674e98a",
     "bytes": 2142
@@ -860,6 +905,11 @@
     "bytes": 15219
   },
   {
+    "path": "tests/test_agent_index.py",
+    "sha256": "29992d1650fd8c07acafcac1b4d8102acf613f5709352771f7c761a40c5552f3",
+    "bytes": 5792
+  },
+  {
     "path": "tests/test_automation.py",
     "sha256": "21e2bfc1c6f9b1b45b0be84ece61222783fe8cba99920d29bcfc40ee4af9a481",
     "bytes": 25672
@@ -878,6 +928,11 @@
     "path": "tests/test_execution_contract.py",
     "sha256": "215705a025a1150ed9a82fe85eca4634a942c8e3e4279efc9215b4df019804af",
     "bytes": 16767
+  },
+  {
+    "path": "tests/test_hitl_skill.py",
+    "sha256": "52913ed24c305ad57c79ee4fb60dba89df076dcec4f45c6e7186f1c6b783430b",
+    "bytes": 1886
   },
   {
     "path": "tests/test_host_ab_eval.py",
@@ -921,7 +976,7 @@
   },
   {
     "path": "tests/test_repository.py",
-    "sha256": "cb1ddbca8de97245e05f5ae9c97def3988920022d83a6b94f9caaa630b2786e3",
+    "sha256": "691165dcb92331112d008e39d78e818f462ec1c0879dae86150f4c2da3905f74",
     "bytes": 14690
   },
   {
@@ -951,7 +1006,7 @@
   },
   {
     "path": "tests/test_skill_search.py",
-    "sha256": "6f2e664825dadcfc697f54586dba005256417597c1e82d5fabfbeed089c48c91",
+    "sha256": "228fcdf2a31c9cddbf4552a3c185dd3f699a33cef87fec483ccb50c32ef157bd",
     "bytes": 17605
   },
   {

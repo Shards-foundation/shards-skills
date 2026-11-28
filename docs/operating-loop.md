@@ -15,6 +15,10 @@ The operating skills live under `skills/shards-*/SKILL.md`. They are reusable pr
 9. **Controlled skill updates** calls `scripts/skill_improver.py` only after reviewed evidence and explicit approval.
 10. **Host compatibility** records what actually runs on each host/version.
 
+## Human intervention (conditional branch)
+
+Use `shards-hitl` when a mandatory human gate or a required environmental prerequisite blocks the original task. Reuse existing `attempt`, `checkpoint`, `decision` and `evidence` events with sanitised references; the skill does not add a scheduler, event type or approval authority. After a trusted response, reconcile live state and verify the missing capability before resuming. Denied or cancelled effects stop; missing verification remains blocked. Without durable state or a communication channel, report the limitation instead of promising automatic continuation. See the [skill](../skills/shards-hitl/SKILL.md) and its frozen scenarios (not executed).
+
 ## Local task record
 
 Requires Python 3.11+ and a trusted full checkout. No dependency installation, third-party code execution, hosting, git mutation or network operations are performed by `operating_ledger.py`.

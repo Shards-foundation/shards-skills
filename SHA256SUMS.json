@@ -96,8 +96,8 @@
   },
   {
     "path": "README.md",
-    "sha256": "a9d32362cfb856a021d8c940b4b21796fd0207ad225e280dd423bb7a8f67a90d",
-    "bytes": 16794
+    "sha256": "90edb5a0aebf16f5d5fba50fe8147aefcd4791731202336c2299cd9093bcea9b",
+    "bytes": 17195
   },
   {
     "path": "SECURITY.md",
@@ -166,8 +166,8 @@
   },
   {
     "path": "docs/automation.md",
-    "sha256": "ed4915f84b17fea926330dc0f16ad114f8f729557a5ddacc07a3b17f7126fd2c",
-    "bytes": 7702
+    "sha256": "5a658a987d896951f04a73438cd21bb5ec4b642081a75c6c2c9d2ebc1bde2276",
+    "bytes": 7789
   },
   {
     "path": "docs/catalogue-guide.md",
@@ -186,8 +186,8 @@
   },
   {
     "path": "docs/faq.md",
-    "sha256": "f2061a28e8b1f0702101126071f8b2abc7520880859a3802bd02128c23718f63",
-    "bytes": 7311
+    "sha256": "1b9f3d6308a104b6e806c2fb4409888da06bedb781d93fe3c20d1afd1bd53e7e",
+    "bytes": 7607
   },
   {
     "path": "docs/first-party-skill-task-evidence.md",
@@ -971,8 +971,8 @@
   },
   {
     "path": "tests/test_repository.py",
-    "sha256": "796af08daea725df581273e1016442e76a3ae1b23b75b710d5c1f48ef2717a31",
-    "bytes": 14098
+    "sha256": "6e79f7c8f20d1d82aa70a751d6595e3fcbe39dded7b4d520310c6cd3c33115ba",
+    "bytes": 16928
   },
   {
     "path": "tests/test_security_assurance.py",

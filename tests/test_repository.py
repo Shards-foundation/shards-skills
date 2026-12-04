@@ -5,6 +5,45 @@ sys.path.insert(0,str(ROOT/'scripts'))
 import validate_skills
 import build_catalogue
 from unittest.mock import patch
+DISTRIBUTION_ROOTS = ('skills', 'plugins/shards-core/skills', '.agents/skills')
+
+def distribution_provenance_violations(root):
+ """Check structural provenance markers, not independent authorship or rights."""
+ errors=[]
+ for rel in ('third_party', 'THIRD_PARTY_NOTICES.md', 'catalogue/imported-skills.json'):
+  path=root/rel
+  if path.exists() or path.is_symlink():
+   errors.append(f'retired import record: {rel}')
+ for rel in DISTRIBUTION_ROOTS:
+  directory=root
+  unsafe=False
+  for part in Path(rel).parts:
+   directory=directory/part
+   if directory.is_symlink() or not directory.is_dir():
+    errors.append(f'missing or symlinked distribution root: {directory}')
+    unsafe=True
+    break
+  if unsafe:
+   continue
+  pending=[directory]
+  while pending:
+   for path in pending.pop().iterdir():
+    if path.is_symlink():
+     errors.append(f'symlink in distribution: {path}')
+     continue
+    if path.name=='UPSTREAM.md':
+     errors.append(f'upstream sidecar: {path}')
+    if path.is_dir():
+     pending.append(path)
+    elif path.name=='SKILL.md':
+     try:
+      meta,_=validate_skills.parse_frontmatter(path.read_text(encoding='utf-8'))
+      if any(key=='upstream' or key.startswith('upstream-') for key in meta):
+       errors.append(f'upstream metadata: {path}')
+     except (OSError, UnicodeError, ValueError) as exc:
+      errors.append(f'invalid descriptor: {path}: {exc}')
+ return errors
+
 class RepositoryTests(unittest.TestCase):
  def test_every_skill_has_valid_metadata(self):
   paths=sorted((ROOT/'skills').glob('*/SKILL.md'))
@@ -40,12 +79,43 @@ class RepositoryTests(unittest.TestCase):
    with self.assertRaisesRegex(ValueError, 'Third-party package'):
     validate_skills.catalogue_entry(path, root)
  def test_active_distribution_excludes_retired_import_records(self):
-  for rel in ('third_party', 'THIRD_PARTY_NOTICES.md', 'catalogue/imported-skills.json'):
-   with self.subTest(path=rel):
-    self.assertFalse((ROOT/rel).exists(), rel)
-    self.assertFalse((ROOT/rel).is_symlink(), rel)
-  for directory in ('skills', 'plugins/shards-core/skills', '.agents/skills'):
-   self.assertEqual(list((ROOT/directory).rglob('UPSTREAM.md')), [])
+  self.assertEqual(distribution_provenance_violations(ROOT), [])
+ def test_distribution_rejects_markers_in_all_skill_trees(self):
+  for directory in DISTRIBUTION_ROOTS:
+   for marker in ('upstream', 'upstream-commit', 'UPSTREAM.md'):
+    with self.subTest(directory=directory, marker=marker), tempfile.TemporaryDirectory() as d:
+     root=Path(d)
+     for rel in DISTRIBUTION_ROOTS:
+      (root/rel).mkdir(parents=True)
+     folder=root/directory/'example'
+     folder.mkdir()
+     descriptor=folder/'SKILL.md'
+     header='---\nname: example\ndescription: Synthetic descriptor.\n'
+     descriptor.write_text(header+'---\nbody', encoding='utf-8')
+     self.assertEqual(distribution_provenance_violations(root), [])
+     if marker=='UPSTREAM.md':
+      (folder/marker).write_text('Synthetic provenance.', encoding='utf-8')
+     else:
+      descriptor.write_text(header+marker+': example\n---\nbody', encoding='utf-8')
+     self.assertTrue(distribution_provenance_violations(root))
+ def test_distribution_rejects_symlinked_skill_paths(self):
+  for directory in DISTRIBUTION_ROOTS:
+   for linked_root in (True, False):
+    with self.subTest(directory=directory, linked_root=linked_root), tempfile.TemporaryDirectory() as d:
+     root=Path(d)/'checkout'
+     outside=Path(d)/'outside'
+     outside.mkdir()
+     (outside/'UPSTREAM.md').write_text('Synthetic provenance.', encoding='utf-8')
+     for rel in DISTRIBUTION_ROOTS:
+      (root/rel).mkdir(parents=True)
+     link=root/directory if linked_root else root/directory/'example'
+     if linked_root:
+      link.rmdir()
+     try:
+      link.symlink_to(outside, target_is_directory=True)
+     except OSError as exc:
+      self.skipTest(str(exc))
+     self.assertTrue(any('symlink' in error for error in distribution_provenance_violations(root)))
  def test_catalogue_builder_never_writes_through_a_symlink(self):
   for linked_directory in (True, False):
    with self.subTest(linked_directory=linked_directory), tempfile.TemporaryDirectory() as directory:

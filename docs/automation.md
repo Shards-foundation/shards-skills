@@ -22,7 +22,7 @@ When paths are intact and descriptive metadata drift needs correction, the opera
 
     python scripts/catalogue_sync.py --write --approve-write
 
-Review the Git diff before committing. The repair refuses to guess when paths/entries are missing. It never edits skill sources or third-party notices.
+Review the Git diff before committing. The repair refuses to guess when paths/entries are missing. It never edits skill sources or licensing records.
 
 ## Named profiles
 

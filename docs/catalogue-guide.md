@@ -21,5 +21,4 @@ owns the curated dispatcher entries. Native host candidates under
 See the [discovery guide](skill-discovery.md) for task queries.
 
 For external packages, use the local [static audit](../plugins/shards-core/skills/shards-skill-audit/SKILL.md).
-The [historical source index](../third_party/SOURCES.md) preserves provenance for
-the retired collection.
+External packages are audit targets, not part of the active first-party catalogue.

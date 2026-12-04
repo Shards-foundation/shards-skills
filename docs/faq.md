@@ -4,7 +4,7 @@ For installation steps, start with the [user guide](user-guide.md). For practica
 
 ## What is Shards Skills?
 
-An independently developed library of reusable procedures for AI-assisted engineering, security, research and operations. Each skill describes when to use it, how to approach a task, what to return and how to verify the outcome.
+A first-party library developed by Shards Foundation, part of the Shards Inc ecosystem, with independently developed reusable procedures for AI-assisted engineering, security, research and operations. Each skill describes when to use it, how to approach a task, what to return and how to verify the outcome.
 
 ## What is the difference between a skill, an agent and an MCP tool?
 
@@ -76,7 +76,7 @@ Yes. Use the existing descriptors as examples: define a specific trigger, prereq
 
 ## Can I use Shards Skills commercially?
 
-The repository's first-party software and documentation are distributed under the [MIT licence](../LICENSE), which permits commercial use, modification and distribution subject to its conditions, including retaining the applicable notices. Third-party material can have separate terms; review the [third-party notices](../THIRD_PARTY_NOTICES.md). The licence does not grant access to paid AI services or external tools.
+The repository's first-party software and documentation are distributed under the [MIT licence](../LICENSE), which permits commercial use, modification and distribution subject to its conditions, including retaining the applicable notices. The active library contains only first-party Shards skills. The licence does not grant access to paid AI services or external tools, which remain subject to their own terms.
 
 ## How do I contribute or report an issue?
 

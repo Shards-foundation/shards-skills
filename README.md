@@ -4,7 +4,7 @@
 
 # Shards Skills
 
-Shards Skills is an independently developed library of workflows for AI-assisted engineering, security, research and operations. It contains 61 catalogue skills, 13 curated Shards Core workflows, and four separate native host candidates.
+Shards Skills is a first-party capability library developed by Shards Foundation, part of the Shards Inc ecosystem. Its Shards-developed workflows support AI-assisted engineering, security, research and operations. It contains 61 catalogue skills, 13 curated Shards Core workflows, and four separate native host candidates.
 
 ## Guides and agent navigation
 
@@ -209,4 +209,4 @@ python scripts/security_lint.py
 python -m unittest discover -s tests -v
 ```
 
-The [security policy](SECURITY.md) covers untrusted instructions and how to report a concern. The original imported collection is accessible through the pinned revision in the [historical source index](third_party/SOURCES.md). Preserved licences and attribution are listed in [Third-party notices](THIRD_PARTY_NOTICES.md).
+The [security policy](SECURITY.md) covers untrusted instructions and how to report a concern. The active catalogue excludes the retired imported skill packages. The first-party-only policy governs new additions; any material from other sources retains its applicable terms. External tools and platforms remain subject to their own terms. For historical releases, see the [archived provenance and notices at the last pre-cleanup revision](https://github.com/Shards-foundation/shards-skills/tree/ac5634f14896218c3b35ba58928d4d5f1ba245dc/third_party) and its [historical notice file](https://github.com/Shards-foundation/shards-skills/blob/ac5634f14896218c3b35ba58928d4d5f1ba245dc/THIRD_PARTY_NOTICES.md).

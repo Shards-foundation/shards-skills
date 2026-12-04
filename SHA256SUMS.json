@@ -76,8 +76,8 @@
   },
   {
     "path": "AGENTS.md",
-    "sha256": "d413d9366dffc19291d03ea1d05c9eb2f657ba2ce336dab0866e2c1e45039414",
-    "bytes": 8656
+    "sha256": "792b6afe1cfcde5ed6fa4e33baa78cac001a562185b328339c6ed8557ee5e54a",
+    "bytes": 8878
   },
   {
     "path": "CLAUDE.md",
@@ -96,18 +96,13 @@
   },
   {
     "path": "README.md",
-    "sha256": "6f992ad893d8cb54d5cd777036ca5fe5337f846afc9155469d95ca0d7a45673d",
-    "bytes": 16729
+    "sha256": "90edb5a0aebf16f5d5fba50fe8147aefcd4791731202336c2299cd9093bcea9b",
+    "bytes": 17195
   },
   {
     "path": "SECURITY.md",
     "sha256": "2e1deb46d2e20218e7f32636e9b1578a7cf9339f75141132963a8592a851e7a8",
     "bytes": 1162
-  },
-  {
-    "path": "THIRD_PARTY_NOTICES.md",
-    "sha256": "811df27fbb9eca6f76f93008ce335ddd27b7b3b6467a0f0804b6b257beec15f3",
-    "bytes": 1098
   },
   {
     "path": "agent-index.yaml",
@@ -171,13 +166,13 @@
   },
   {
     "path": "docs/automation.md",
-    "sha256": "9de88471a8df2f4973c4e27274de92e3903b9e1897ba813b0b0eb7c6042f4043",
-    "bytes": 7704
+    "sha256": "5a658a987d896951f04a73438cd21bb5ec4b642081a75c6c2c9d2ebc1bde2276",
+    "bytes": 7789
   },
   {
     "path": "docs/catalogue-guide.md",
-    "sha256": "28cf37c8906d773345497d013c162d84b6304a082658c08482ad6fbd50647069",
-    "bytes": 1508
+    "sha256": "8f9e9b26b42f0af8b9f9b39956a4d5f8f13ce859c623ba06b2347b18f6fdd58f",
+    "bytes": 1485
   },
   {
     "path": "docs/compatibility.md",
@@ -191,8 +186,8 @@
   },
   {
     "path": "docs/faq.md",
-    "sha256": "1752a7d3fc3f50858cfe5137bee47bc5fa2faf5bb71c4af08c95abfc10df8e77",
-    "bytes": 7238
+    "sha256": "1b9f3d6308a104b6e806c2fb4409888da06bedb781d93fe3c20d1afd1bd53e7e",
+    "bytes": 7607
   },
   {
     "path": "docs/first-party-skill-task-evidence.md",
@@ -976,8 +971,8 @@
   },
   {
     "path": "tests/test_repository.py",
-    "sha256": "691165dcb92331112d008e39d78e818f462ec1c0879dae86150f4c2da3905f74",
-    "bytes": 14690
+    "sha256": "6e79f7c8f20d1d82aa70a751d6595e3fcbe39dded7b4d520310c6cd3c33115ba",
+    "bytes": 16928
   },
   {
     "path": "tests/test_security_assurance.py",
@@ -1028,175 +1023,5 @@
     "path": "tests/test_vibecode_guard_review.py",
     "sha256": "ace4dfc2008fd81c7400c1a413a3a3ce46c68a91fcc65c394a0b30133980ba93",
     "bytes": 13984
-  },
-  {
-    "path": "third_party/SOURCES.md",
-    "sha256": "5aa949f1313c259f05d8503a933ef1bb4d84fa9c8c8aaa24b549d9a4c4c3c4c1",
-    "bytes": 3288
-  },
-  {
-    "path": "third_party/licenses/addy-agent-skills/LICENSE",
-    "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
-    "bytes": 1068
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-academy-guide-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-algorithmic-art-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-brand-guidelines-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-canvas-design-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-claude-api-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-discernment-nudge-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-docx-LICENSE.txt",
-    "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
-    "bytes": 1467
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-frontend-design-LICENSE.txt",
-    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
-    "bytes": 10174
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-internal-comms-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-mcp-builder-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-pdf-LICENSE.txt",
-    "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
-    "bytes": 1467
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-pptx-LICENSE.txt",
-    "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
-    "bytes": 1467
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-skill-creator-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-slack-gif-creator-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-theme-factory-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-web-artifacts-builder-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-webapp-testing-LICENSE.txt",
-    "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
-    "bytes": 11345
-  },
-  {
-    "path": "third_party/licenses/anthropics-skills/skill-xlsx-LICENSE.txt",
-    "sha256": "79f6d8f5b427252fa3b1c11ecdbdb6bf610b944f7530b4de78f770f38741cfaa",
-    "bytes": 1467
-  },
-  {
-    "path": "third_party/licenses/awesome-llm-apps/LICENSE",
-    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
-    "bytes": 11357
-  },
-  {
-    "path": "third_party/licenses/cloudflare-security-audit/LICENSE",
-    "sha256": "e598e694aa506650c7192d5ea3be0e50aca0d356ea00551c53429f0b01eb6391",
-    "bytes": 1078
-  },
-  {
-    "path": "third_party/licenses/day-trader-skill/LICENSE",
-    "sha256": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c",
-    "bytes": 1073
-  },
-  {
-    "path": "third_party/licenses/deer-flow/LICENSE",
-    "sha256": "b23dff4d4bac8d17b6efaaa7e88c2b730149c4dda45699ce676b719cfdffe7e1",
-    "bytes": 1134
-  },
-  {
-    "path": "third_party/licenses/ecc/LICENSE",
-    "sha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
-    "bytes": 1071
-  },
-  {
-    "path": "third_party/licenses/ecc/skill-osint-investigation-LICENSE.txt",
-    "sha256": "2ee4926edd20442e2237f93f90bcb519f97b4200f0334426e76f273be6a764d4",
-    "bytes": 14494
-  },
-  {
-    "path": "third_party/licenses/librechat/LICENSE",
-    "sha256": "1ce5c9d51e5ab764b44142cd44d1e687f5bfe32f807c7221c14d061007309b97",
-    "bytes": 1066
-  },
-  {
-    "path": "third_party/licenses/microsoft-agent-framework/LICENSE",
-    "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
-    "bytes": 1141
-  },
-  {
-    "path": "third_party/licenses/nvidia-skillspector/LICENSE",
-    "sha256": "9f8785b47596b2993a17a3fa8d747ae63126a2c5e80a9e77195a907273d71839",
-    "bytes": 10782
-  },
-  {
-    "path": "third_party/licenses/obra-superpowers/LICENSE",
-    "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
-    "bytes": 1070
-  },
-  {
-    "path": "third_party/licenses/rebelytics-observer/LICENSE",
-    "sha256": "50bfbf25300f4b6c06f5c286bc9f63b2fe43a548233d633a6798a78a785bdb98",
-    "bytes": 18652
-  },
-  {
-    "path": "third_party/licenses/scientific-agent-skills/LICENSE.md",
-    "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
-    "bytes": 1068
-  },
-  {
-    "path": "third_party/licenses/scientific-agent-skills/skill-pacsomatic-LICENSE",
-    "sha256": "bd75c6ca96dbf29c56c1735066bbb7e2898a19701a8e5cd674bd46b27451b64c",
-    "bytes": 1068
-  },
-  {
-    "path": "third_party/licenses/taste-skill/LICENSE",
-    "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
-    "bytes": 1065
   }
 ]

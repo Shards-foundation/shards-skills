@@ -1,0 +1,45 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Shards Skills
+  structure:
+    - type: section
+      key: section-skills-guides
+      title: Guides and Documentation
+      path: guides
+      default: true
+      children:
+        - type: space
+          key: space-skills-guides
+          title: User and Agent Guides
+          path: documentation
+          default: true
+          content:
+            directory: ./docs
+            language: en
+    - type: section
+      key: section-skills-catalogue
+      title: Skill Catalogue
+      path: catalogue
+      children:
+        - type: space
+          key: space-skills-catalogue
+          title: First-party Skill Library
+          path: skills
+          default: true
+          content:
+            directory: ./skills
+            language: en
+    - type: section
+      key: section-skills-core
+      title: Shards Agent Core
+      path: core
+      children:
+        - type: space
+          key: space-skills-core
+          title: Curated Core Workflows
+          path: workflows
+          default: true
+          content:
+            directory: ./plugins/shards-core
+            language: en
